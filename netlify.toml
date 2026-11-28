@@ -1,2 +1,4 @@
 [build]
   publish = "site"
+  # Only rebuild when the public site changes; demo pushes (docs/) don't use Netlify credits.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- site/ netlify.toml"

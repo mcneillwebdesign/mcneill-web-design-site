@@ -1,0 +1,1 @@
+Free website demos for prospects, served by GitHub Pages (main branch, /docs). Each demo lives in docs/<slug>/, is marked noindex and carries a "free demo, not live" banner. Only public business information goes here: no form submissions, personal data or secrets. Delete a demo when the business asks or is marked "Do not contact".
